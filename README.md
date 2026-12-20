@@ -21,7 +21,7 @@
   <tr>
     <td>
       <a href="./LICENSE">
-        <img src="https://www.gnu.org/graphics/gplv3-or-later.svg">
+        <img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0">
       </a>
     </td>
     <td>

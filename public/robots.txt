@@ -7,3 +7,18 @@ Disallow: /wp-login.php
 Disallow: /archives/edit/
 Disallow: /tags/
 Disallow: /tag/
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /

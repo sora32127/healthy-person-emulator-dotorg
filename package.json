@@ -1,5 +1,6 @@
 {
   "name": "healthy-person-emulator-dotorg",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "type": "module",
   "sideEffects": false,
