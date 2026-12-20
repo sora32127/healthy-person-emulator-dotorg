@@ -186,7 +186,13 @@ export default function Component() {
 
       <H2>開発について</H2>
       <ul>
-        <li>健常者エミュレータ事例集のコードは、GPL-3.0ライセンスの元公開されています。</li>
+        <li>
+          健常者エミュレータ事例集のコードは、
+          <a href="https://github.com/sora32127/healthy-person-emulator-dotorg/blob/main/LICENSE">
+            MIT + NO CLAUDE License (MITNC-1.0)
+          </a>
+          の元公開されています。
+        </li>
         <li>
           コードの改善やバグ修正の提案がある場合は、
           <a href="https://discord.com/invite/sQehNGTnSg">Discord</a>
